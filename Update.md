@@ -3,7 +3,7 @@ This page will contain information that might be usefull when updating certain p
 # Update Dependencies
 
 The process of updating depedencies will mostly be done with dependabot. Normally, all new updates will be detected automatically and a pull request will be created by the bot. The process of accepting these PRs is defined in the way, that one developer must check and approve the update. A second developer is needed to finally accept the PR and merge it into the development branch. 
-Yet to be implemented unit tests will be used to make for breaking changes easier.
+Yet to be implemented unit tests will be used to make looking for breaking changes easier.
 
 # Update Java Version
 
