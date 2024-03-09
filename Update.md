@@ -27,3 +27,12 @@ Updating the maven version is as easy as calling this command:
 ./mvnw wrapper:wrapper -Dmaven=x.y.z
 ```
 where `x.y.z` stands for the version you want to install. Maven itself will make sure to install the specified version and update the wrapper.
+
+## Update Project Version
+
+The project version has to be updated at the following locations:
+- [ ] parent `pom.xml`
+- [ ] version default in `.github/workflows/build.yaml`
+- [ ] various occurences in `README.md`
+
+After that a tag with the format `v<version>` can be pushed to build and release the project.
