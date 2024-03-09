@@ -28,7 +28,7 @@ Updating the maven version is as easy as calling this command:
 ```
 where `x.y.z` stands for the version you want to install. Maven itself will make sure to install the specified version and update the wrapper.
 
-## Update Project Version
+# Update Project Version
 
 The project version has to be updated at the following locations:
 - [ ] parent `pom.xml`
