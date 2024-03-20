@@ -30,9 +30,5 @@ where `x.y.z` stands for the version you want to install. Maven itself will make
 
 # Update Project Version
 
-The project version has to be updated at the following locations:
-- [ ] parent `pom.xml`
-- [ ] version default in `.github/workflows/build.yaml`
-- [ ] various occurences in `README.md`
-
+To update the project version, you just have to update the version in the parent `pom.xml`.
 After that a tag with the format `v<version>` can be pushed to build and release the project.
