@@ -1,5 +1,3 @@
-# Docker
-
 Alternatively to starting the server using a `jar`, it is possible to run the server in a docker container. Automatic builds are released to the [GitHub Container Registry](https://github.com/schlunzis/Kurtama/pkgs/container/kurtama%2Fserver) every time there is a merge into the `develop` or `main` branch. 
 
 This provided image can be used to create a `docker-compose.yml` file to start the server. By default the drivers for `h2` (for development and testing) and `postgresql` are included.
