@@ -6,7 +6,7 @@ This provided image can be used to create a `docker-compose.yml` file to start t
 ```yaml
 services:
   kurtama-server:
-    image: ghcr.io/schlunzis/kurtama/server:v0.0.1-alpha-20240806122353 # does not support postgresql yet
+    image: ghcr.io/schlunzis/kurtama/server:latest
     ports:
       - "8007:8007"
     environment:
